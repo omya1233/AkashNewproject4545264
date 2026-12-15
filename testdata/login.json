@@ -1,0 +1,11 @@
+
+{
+"url":"https://practicetestautomation.com/practice-test-login/",
+"user":"student",
+"pass":"Password123",
+"invaliduser":"8u8uued",
+"invalidpass":"aldklkd",
+"errormsguser":"Your username is invalid!",
+"errormsg":"Your password is invalid!",
+"successmessasg":"Logged In Successfully"
+}
