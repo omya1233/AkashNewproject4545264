@@ -27,6 +27,7 @@ await page.locator('.btn.btn-custom').nth(2).click()
 //click on checkout button
 
 await page.getByText('Checkout' ,{exact:true}).click()
+await expect (page).toHaveTitle()
 await page.waitForTimeout(3000)
 
 //Provide the country name

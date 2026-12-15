@@ -46,6 +46,11 @@ Version control is used to manage the source code and track changes made to the 
 after line 9 suggestion command will be shown in the terminal.
 use the command to push the code to the remote branch.
 
+Command :-git push --set-upstream origin TestBranch02
+[This is the one time command]
 //ok
 
+Note:-
+
+Above 1-9 steps need to do on daily basis as QA
 */
