@@ -21,6 +21,8 @@ Below AI tools used in Playwright automtion
 3.Gemini Asist tool
 4.claude code for VS code-Its Paid version not free version
 5.Playwright MCP[model context protocol]
-6.Playwright specific agents[planner,healer,generator]
+6.Playwright specific agents[planner,healer,generator]-No used 
+
+//This is new things are launched
 */
 
