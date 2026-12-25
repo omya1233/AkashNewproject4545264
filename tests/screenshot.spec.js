@@ -30,8 +30,8 @@ await page.locator('.accordion-button collapsed').screenshot({path:"screenshot/e
 
 })
 
-/*
-retry mechanisum:- If any test cases failed in one file then only that test cases run 3 times
 
-For that use configuration like:-  /* Retry on CI only */ retries: //process.env.CI ? 2 : 2,
+//retry mechanisum:- If any test cases failed in one file then only that test cases run 3 times
+
+//For that use configuration like:-  /* Retry on CI only */ retries: //process.env.CI ? 2 : 2,
 
